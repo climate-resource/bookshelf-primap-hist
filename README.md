@@ -1,7 +1,12 @@
 # PRIMAP-hist
 
-National historical greenhouse gas emissions for every country and Kyoto gas from 1750,
-combining country reported inventories with third party data to fill the gaps.
+PRIMAP-hist combines national inventories with third-party estimates of greenhouse gas emissions.
+[Explore emissions by country, sector, and gas](https://www.climate-resource.com/tools/primap-hist)
+or [get the dataset and citation on Bookshelf](https://bookshelf.climateresource.com.au/datasets/primap-hist).
+
+[Version 2.8](https://doi.org/10.5281/zenodo.22876287) covers 1750 to 2025.
+The explorer starts in 1850.
+Check the licence for the version you use.
 
 This repository is a feedstock containing code that turns upstream data into books on the
 [bookshelf](https://github.com/climate-resource/bookshelf).
