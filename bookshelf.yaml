@@ -14,6 +14,10 @@ volume:
     - nitrous-oxide
     - f-gases
     - emissions
+    - greenhouse-gas
+    - country-emissions
+    - sectoral-emissions
+    - national-inventories
     - country-reported
     - historical
   update_cadence: annual
@@ -318,8 +322,25 @@ books:
     license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
     doi: 10.5281/zenodo.22876287
     release_date: 2026-09-28
+    release_url: https://doi.org/10.5281/zenodo.22876287
+    documentation_url: https://www.climate-resource.com/tools/primap-hist
     description: >-
-      Covers 1750 to 2025.
+      PRIMAP-hist v2.8 provides annual greenhouse gas emissions by country, region,
+      sector, and gas from 1750 to 2025.
+      Compare carbon dioxide (CO₂), methane (CH₄), and nitrous oxide (N₂O)
+      across energy, industrial processes, and agriculture.
+      Bookshelf reports individual gases in kilotonnes per year.
+      One series gives priority to national inventories and the other to third-party estimates.
+    intended_uses: >-
+      Compare national emissions inventories, track progress towards climate targets,
+      or prepare country data for emissions reporting.
+      The Climate Resource explorer shows emissions from 1850 and gives priority
+      to country-reported data.
+    limitations: >-
+      Treat 2025 as provisional. Where recent data are missing, the authors extrapolate
+      emissions from earlier years.
+      Check whether each total includes land use, land-use change, and forestry.
+      Changes in inventory methods can affect year-to-year comparisons.
     authors:
       - name: Gütschow, Johannes
         orcid: 0000-0001-9944-3685
